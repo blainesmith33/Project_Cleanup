@@ -788,7 +788,8 @@ The next concrete sequence should be:
 1. [ ] Finalize the standardized historical-chat forensic extraction questionnaire.
 2. [ ] Define the Project Reconstruction Record format.
 3. [ ] Define the Project Maturity Record and scoring/evidence rules.
-4. [ ] Create the initial project inventory.
+4. [x] Create the initial project inventory.
+   Evidence: `reports/Local_Repository_Inventory_2026-08-23.md`, `reports/Repository_Reconciliation_Matrix_2026-08-23.md`, and `reports/Duplicate_and_Cleanup_Candidates_2026-08-23.md`.
 5. [ ] Select a small group of representative projects.
 6. [ ] Run the manual reconstruction process on them.
 7. [ ] Refine the process based on failures/ambiguities.
