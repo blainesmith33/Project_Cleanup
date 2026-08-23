@@ -4,7 +4,8 @@ This is the consolidated list of work we identified in this conversation.
 
 ## 1. Reconstruct the Existing Project Portfolio
 
-* [ ] Create a complete inventory of existing projects/repositories.
+* [x] Create a complete inventory of existing projects/repositories.
+  * Evidence: `reports/Local_Repository_Inventory_2026-08-23.md`, `reports/Repository_Reconciliation_Matrix_2026-08-23.md`, and `reports/Duplicate_and_Cleanup_Candidates_2026-08-23.md`.
 * [ ] Separate true systems/projects from:
 
   * historical repositories;
