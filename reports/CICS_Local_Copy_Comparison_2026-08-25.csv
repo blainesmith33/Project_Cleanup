@@ -1,0 +1,12 @@
+comparison,left_scope,right_scope,path_mapping,left_rows,right_rows,byte_identical_same_path,same_path_different_content,left_only,right_only,conclusion
+principal,cics,rag_project/cics,same relative path,20210,288959,82,1,20127,288876,Partial divergent copies; rag_project/cics contains later pipeline and generated state while cics retains unique artifact workflow and larger older source subset
+corpus,rag_sources,cics/corpora/coding/sources,strip cics corpus prefix,20975,20021,20021,0,954,0,rag_sources is an exact superset for hash-covered rows
+corpus,rag_sources,rag_project/cics/corpora/coding/sources,strip rag_project/cics corpus prefix,20975,968,968,0,20007,0,rag_sources is an exact superset for hash-covered rows
+corpus,rag_sources,cics_v2/corpora/coding/sources,strip cics_v2 corpus prefix,20975,669395,6,0,20969,669389,Mostly distinct generations; cics_v2 is a broad expanded technical corpus
+corpus,cics/corpora/coding/sources,cics_v2/corpora/coding/sources,strip both corpus prefixes,20021,669395,0,0,20021,669395,No same-path hash-covered overlap; do not treat cics_v2 as a simple successor copy
+named_file,cics/config/paths.json,rag_project/cics/config/paths.json,direct,1,1,1,0,0,0,Exact duplicate with stale Windows paths
+named_file,cics/scripts/chunk_documents.py,rag_project/cics/scripts/chunk_coding_corpus.py,renamed logical match,1,1,1,0,0,0,Exact duplicate under different names
+named_file,cics/scripts/create_embeddings.py,rag_project/cics/scripts/create_embeddings.py,direct,1,1,0,1,0,0,Major conflict; 927-byte placeholder-hash implementation versus 13072-byte resumable SentenceTransformer implementation
+named_file,rag_project/artifact_input.py,cics/artifact_input.py,direct,1,1,1,0,0,0,Exact duplicate historical support copy
+named_file,rag_project/parse_and_write.py,cics/parse_and_write.py,direct,1,1,0,1,0,0,Conflict; cics version adds artifact_paths.resolve_path while rag_project version hard-codes /home/kimberly
+named_file,root rag_sources_tree_final.txt,rag_sources/rag_sources_tree_final.txt,direct,1,1,1,0,0,0,Exact duplicate historical tree inventory
