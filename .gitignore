@@ -1,0 +1,3 @@
+# Byte-exact local recovery archives are retained outside Git history.
+/recovery/**/*.bundle
+/recovery/**/*.tar
