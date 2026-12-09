@@ -13,4 +13,4 @@ Project_Cleanup is the durable control repository for the overall project and re
 
 Potentially destructive cleanup operations must be based on recorded reconciliation evidence rather than assumptions. This repository preserves that evidence and the decisions derived from it.
 
-The current baseline consists of the master action list and the dated reports in `reports/`.
+The current baseline consists of the master action list and the dated reports in `reports/`, and recovery manifests in `recovery/`.
